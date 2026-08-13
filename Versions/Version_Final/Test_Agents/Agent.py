@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 # Load environment variables from .env file
 load_dotenv()
-GEMINI_API_KEY = "AIzaSyApG8F4UIy371ryJ8bsSHT6xftHmplm21M"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 
 app = Flask(__name__)
 
